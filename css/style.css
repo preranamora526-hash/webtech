@@ -1,0 +1,146 @@
+.maincomponent
+{
+    background-color:aqua;
+    text-align:justify;
+    display:flex;
+    color: rgb red,green, blue;
+}
+.boxcls
+{
+    border: 2px solid rgb(red, green, blue);
+}
+.box
+{
+    width: 180px;
+    height: 180px;
+    font-size: 6em;
+    border-radius: 17px ;
+}
+#box1
+{
+   background-color: brown;
+   border:2px;
+}
+#box2
+{
+    background-color: green;
+    border:2px;
+}
+#box3
+{
+    background-color: pink;
+    border:2px;
+}
+#box4
+{
+    background-color: lavenderblush;
+    border:2px;
+}
+#box5
+{
+    background-color: blanchedalmond;
+    border:2px;
+    transition: width 2s;
+}
+#box5:hover
+{
+    background-color: rgb(78,134,183);
+    width: 500px;
+    height: 250px;
+}
+.newboxs{
+    border: 2px solid black;
+}
+.newbox{
+    width:180px;
+    height: 180px;
+    font-size: 12px;
+    border-radius: 16px;
+    background-color: violet;
+    transition: width 2s;
+}
+#b1
+{
+    background-color: blue;
+    transition-timing-function: linear;
+}
+#b1:hover{
+    background-color: aqua;
+    width: 300px;
+}
+#b2
+{
+    background-color: beige;
+    transition-timing-function: linear;
+}
+#b2:hover{
+    background-color: aquamarine;
+    width: 300px;
+}
+#b3
+{
+    background-color: pink;
+    transition-timing-function: linear;
+}
+#b3:hover{
+    background-color: red;
+    width: 300px;
+}
+#b4
+{
+    background-color: peru;
+    transition-timing-function: linear;
+}
+#b4:hover{
+    background-color: purple;
+    width: 300px;
+}
+#b5
+{
+    background-color: yellowgreen;
+    transition-timing-function: linear;
+}
+#b5:hover{
+    background-color: lavender;
+    width: 300px;
+}
+.newrotate
+{
+    width:280px;
+    height: 280px;
+    border-radius: 16px;
+    background-color: aquamarine;
+    transition: width 2s,height 2s,transform 2s
+}
+#newrotate:hover
+{
+    width: 400px;
+    height: 400px;
+    background-color: yellow;
+    transform:rotate(180deg);
+}
+.scrolltext
+{
+ font-family: 'Lucida Grande';
+ font-style: oblique;
+ font-size: 30px;
+ width: 100%;
+ color: blueviolet;
+ overflow: hidden;
+ box-sizing: border-box;
+ border: 2px solid black;
+ white-space: nowrap;
+}
+.scrolltext span
+{
+    display: inline-block;
+    padding-left: 100%;
+    animation-name: scroll-right-left;
+    animation-duration: 15s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes scroll-right-left{
+    from{transform:translateX(100%);}
+    to{transform:translateX(-100%);}
+} 
